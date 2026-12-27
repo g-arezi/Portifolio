@@ -2297,3 +2297,27 @@ section {
     .lang-name { width: 9.4rem; white-space: normal; line-height: 1.25; }
     .home-panel { margin-top: 2rem; }
 }
+
+/* ============================================================
+   FEATURED PROJECTS
+   ============================================================ */
+.projects-subtitle {
+    margin: 4rem 0 2rem;
+    text-align: center;
+    font-size: 2.2rem;
+}
+
+.project-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-top: auto;
+}
+
+@media (min-width: 900px) {
+    .projects-container.featured-projects {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        max-width: 90rem;
+        margin-inline: auto;
+    }
+}

@@ -170,6 +170,12 @@ if (nextBtn && swiper) nextBtn.addEventListener('click', () => swiper.slideNext(
         return LANG_ICONS[lang] || LANG_ICONS['N/A'];
     }
 
+    // Repo names/descriptions come from third parties (starred list)
+    const ESCAPES = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' };
+    function esc(text) {
+        return String(text).replace(/[&<>"']/g, ch => ESCAPES[ch]);
+    }
+
     // ---- Card builders ----
     function formatDate(iso) {
         const date = new Date(iso);
@@ -184,7 +190,7 @@ if (nextBtn && swiper) nextBtn.addEventListener('click', () => swiper.slideNext(
     function buildRepoCard(repo) {
         const lang       = repo.language || 'N/A';
         const isFeatured = repo.stargazers_count >= 10;
-        const desc       = repo.description ? `<p class="project-desc">${repo.description}</p>` : '';
+        const desc       = repo.description ? `<p class="project-desc">${esc(repo.description)}</p>` : '';
         const stars      = repo.stargazers_count
             ? `<span class="project-stars"><i class="bx bxs-star"></i> ${repo.stargazers_count}</span>`
             : '';
@@ -206,7 +212,7 @@ if (nextBtn && swiper) nextBtn.addEventListener('click', () => swiper.slideNext(
 
     function buildStarredCard(repo) {
         const lang      = repo.language || 'N/A';
-        const desc      = repo.description ? `<p class="project-desc">${repo.description}</p>` : '';
+        const desc      = repo.description ? `<p class="project-desc">${esc(repo.description)}</p>` : '';
         const owner     = `<span class="starred-owner"><i class="bx bx-user"></i> ${repo.full_name}</span>`;
 
         return `
@@ -226,6 +232,33 @@ if (nextBtn && swiper) nextBtn.addEventListener('click', () => swiper.slideNext(
     }
 
     // ---- Fetch helpers ----
+    // GitHub allows 60 anonymous requests/hour per IP: cache the answer and
+    // fall back to the last copy when the API refuses
+    const CACHE_TTL = 60 * 60 * 1000;
+
+    function fetchCached(url) {
+        const key = 'gh:' + url;
+        let cached = null;
+        try { cached = JSON.parse(localStorage.getItem(key)); } catch (e) { /* ignore */ }
+        if (cached && Date.now() - cached.time < CACHE_TTL) return Promise.resolve(cached.data);
+
+        return fetchAllPages(url).then(
+            data => {
+                try { localStorage.setItem(key, JSON.stringify({ time: Date.now(), data: data.map(slim) })); } catch (e) { /* ignore */ }
+                return data;
+            },
+            err => {
+                if (cached) return cached.data;
+                throw err;
+            }
+        );
+    }
+
+    // Keep only what the cards use, so the cache stays small
+    function slim({ name, full_name, html_url, description, language, stargazers_count, updated_at }) {
+        return { name, full_name, html_url, description, language, stargazers_count, updated_at };
+    }
+
     function fetchAllPages(baseUrl) {
         const results = [];
 
@@ -312,7 +345,7 @@ if (nextBtn && swiper) nextBtn.addEventListener('click', () => swiper.slideNext(
     function loadRepos() {
         if (!reposContainer) return;
 
-        fetchAllPages(`https://api.github.com/users/${GITHUB_USER}/repos?sort=updated&per_page=100`)
+        fetchCached(`https://api.github.com/users/${GITHUB_USER}/repos?sort=updated&per_page=100`)
             .then(repos => {
                 if (!repos.length) {
                     reposContainer.innerHTML = '<p class="empty-msg" data-i18n="projects.empty">Nenhum repositório encontrado.</p>';
@@ -336,7 +369,7 @@ if (nextBtn && swiper) nextBtn.addEventListener('click', () => swiper.slideNext(
         if (starredLoaded || !starredContainer) return;
         starredLoaded = true;
 
-        fetchAllPages(`https://api.github.com/users/${GITHUB_USER}/starred?per_page=100`)
+        fetchCached(`https://api.github.com/users/${GITHUB_USER}/starred?per_page=100`)
             .then(repos => {
                 if (!repos.length) {
                     starredContainer.innerHTML = '<p class="empty-msg" data-i18n="projects.emptyStarred">Nenhum favorito encontrado.</p>';

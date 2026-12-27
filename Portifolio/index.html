@@ -8,6 +8,16 @@
     <meta name="description" content="Portfólio de Gabriel Arezi, FullStack Developer.">
     <meta name="keywords" content="Portfólio de Gabriel Arezi, FullStack Developer">
     <meta name="author" content="Gabriel Arezi">
+    <meta name="theme-color" content="#05060f">
+
+    <!-- Link previews (WhatsApp, LinkedIn, Discord...) -->
+    <link rel="canonical" href="https://portifolio-beta-five-52.vercel.app/">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://portifolio-beta-five-52.vercel.app/">
+    <meta property="og:title" content="Portfólio | Gabriel Arezi">
+    <meta property="og:description" content="Portfólio de Gabriel Arezi, FullStack Developer.">
+    <meta property="og:image" content="https://portifolio-beta-five-52.vercel.app/img/Perfil%20V1.jpg">
+    <meta name="twitter:card" content="summary">
     <link rel="icon" href="img/Ícone V1.png" type="image/png">
 
     <title>Portfólio | Gabriel Arezi</title>
@@ -475,8 +485,52 @@
 
     <!-- ===== PROJECTS ===== -->
     <section class="projects" id="projects">
-        <h2 class="heading" data-i18n-html="projects.heading">Meus <span>Projetos</span> no GitHub</h2>
+        <h2 class="heading" data-i18n-html="projects.heading">Meus <span>Projetos</span></h2>
         <div class="underline"></div>
+
+        <!-- Featured (static, so it shows even if the GitHub API is unavailable) -->
+        <h3 class="projects-subtitle" data-i18n="featured.title">Destaques</h3>
+        <div class="projects-container featured-projects">
+            <article class="project-card">
+                <div class="project-lang"><i class="fab fa-js" style="color:#3178c6"></i> TypeScript</div>
+                <h3><a href="https://cade-meu-pacote.vercel.app" target="_blank" rel="noopener noreferrer">Cadê Meu Pacote</a></h3>
+                <p class="project-desc" data-i18n="featured.pacote">Rastreamento unificado de encomendas com mais de 20 provedores nacionais e internacionais.</p>
+                <div class="project-actions">
+                    <a class="repo-link" href="https://cade-meu-pacote.vercel.app" target="_blank" rel="noopener noreferrer"><i class="bx bx-link-external"></i> <span data-i18n="featured.live">Ver online</span></a>
+                    <a class="repo-link" href="https://github.com/g-arezi/Cade-meu-pacote" target="_blank" rel="noopener noreferrer"><i class="bx bxl-github"></i> <span data-i18n="featured.code">Código</span></a>
+                </div>
+            </article>
+
+            <article class="project-card">
+                <div class="project-lang"><i class="fab fa-php" style="color:#777bb4"></i> PHP</div>
+                <h3><a href="https://github.com/g-arezi/brasil-logistica" target="_blank" rel="noopener noreferrer">Brasil Logística</a></h3>
+                <p class="project-desc" data-i18n="featured.logistica">Plataforma que conecta empresas, transportadoras, agenciadores e motoristas.</p>
+                <div class="project-actions">
+                    <a class="repo-link" href="https://github.com/g-arezi/brasil-logistica" target="_blank" rel="noopener noreferrer"><i class="bx bxl-github"></i> <span data-i18n="featured.code">Código</span></a>
+                </div>
+            </article>
+
+            <article class="project-card">
+                <div class="project-lang"><i class="fab fa-php" style="color:#777bb4"></i> PHP</div>
+                <h3><a href="https://github.com/g-arezi/HelpDeskv4" target="_blank" rel="noopener noreferrer">HelpDesk</a></h3>
+                <p class="project-desc" data-i18n="featured.helpdesk">Sistema de suporte técnico em PHP puro, com MVC, chat, tema claro/escuro e layout responsivo.</p>
+                <div class="project-actions">
+                    <a class="repo-link" href="https://github.com/g-arezi/HelpDeskv4" target="_blank" rel="noopener noreferrer"><i class="bx bxl-github"></i> <span data-i18n="featured.code">Código</span></a>
+                </div>
+            </article>
+
+            <article class="project-card">
+                <div class="project-lang"><i class="fab fa-css3-alt" style="color:#264de4"></i> CSS</div>
+                <h3><a href="https://agencia-it.vercel.app" target="_blank" rel="noopener noreferrer">IT Soluções Digitais</a></h3>
+                <p class="project-desc" data-i18n="featured.agencia">Site institucional de uma agência de soluções digitais.</p>
+                <div class="project-actions">
+                    <a class="repo-link" href="https://agencia-it.vercel.app" target="_blank" rel="noopener noreferrer"><i class="bx bx-link-external"></i> <span data-i18n="featured.live">Ver online</span></a>
+                    <a class="repo-link" href="https://github.com/g-arezi/AgenciaIT" target="_blank" rel="noopener noreferrer"><i class="bx bxl-github"></i> <span data-i18n="featured.code">Código</span></a>
+                </div>
+            </article>
+        </div>
+
+        <h3 class="projects-subtitle" data-i18n="featured.all">Todos no GitHub</h3>
 
         <!-- Tabs -->
         <div class="projects-tabs" role="tablist" aria-label="Tipo de projetos">
