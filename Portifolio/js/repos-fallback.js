@@ -263,3 +263,122 @@ window.REPOS_FALLBACK = [
   "updated_at": "2025-04-16T12:00:00Z"
  }
 ];
+window.STARRED_FALLBACK = [
+ {
+  "name": "ScreenDepresso",
+  "full_name": "NadsonJR/ScreenDepresso",
+  "html_url": "https://github.com/NadsonJR/ScreenDepresso",
+  "description": "A printscreen software with editor ",
+  "language": "Python",
+  "stargazers_count": 1,
+  "updated_at": "2026-11-03T14:16:28Z"
+ },
+ {
+  "name": "BaseJava",
+  "full_name": "luc4sfernandes/BaseJava",
+  "html_url": "https://github.com/luc4sfernandes/BaseJava",
+  "description": "Repositório de estudos progressivos em Java, do zero à maestria em arquitetura backend.",
+  "language": "Java",
+  "stargazers_count": 4,
+  "updated_at": "2026-11-23T11:32:48Z"
+ },
+ {
+  "name": "SambaTu",
+  "full_name": "HideMeBr/SambaTu",
+  "html_url": "https://github.com/HideMeBr/SambaTu",
+  "description": "Versão Brasileira da famosa RockYou. Nesta lista de senhas existem senhas 100% brasileiras que estavam em vazamentos, logs de infostealer, etc.",
+  "language": null,
+  "stargazers_count": 512,
+  "updated_at": "2026-12-26T19:31:49Z"
+ },
+ {
+  "name": "free-for-dev",
+  "full_name": "ripienaar/free-for-dev",
+  "html_url": "https://github.com/ripienaar/free-for-dev",
+  "description": "A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev",
+  "language": "HTML",
+  "stargazers_count": 146601,
+  "updated_at": "2026-12-27T17:33:44Z"
+ },
+ {
+  "name": "brasil-logistica",
+  "full_name": "g-arezi/brasil-logistica",
+  "html_url": "https://github.com/g-arezi/brasil-logistica",
+  "description": "Sistema moderno e escalavel focado em conectar Empresas, Transportadoras, Agenciadores e Motoristas de todo o Brasil para negociacao e gestao de fretes.",
+  "language": "PHP",
+  "stargazers_count": 1,
+  "updated_at": "2026-03-31T20:34:42Z"
+ },
+ {
+  "name": "volume-control-extension",
+  "full_name": "g-arezi/volume-control-extension",
+  "html_url": "https://github.com/g-arezi/volume-control-extension",
+  "description": null,
+  "language": "JavaScript",
+  "stargazers_count": 2,
+  "updated_at": "2026-03-16T21:05:19Z"
+ },
+ {
+  "name": "HelpDeskv4",
+  "full_name": "g-arezi/HelpDeskv4",
+  "html_url": "https://github.com/g-arezi/HelpDeskv4",
+  "description": "Sistema de suporte técnico em PHP puro com armazenamento JSON — MVC, tema escuro/claro, chat, mobile responsivo.",
+  "language": "PHP",
+  "stargazers_count": 2,
+  "updated_at": "2026-03-24T20:04:06Z"
+ },
+ {
+  "name": "BibliotecaDev",
+  "full_name": "KAYOKG/BibliotecaDev",
+  "html_url": "https://github.com/KAYOKG/BibliotecaDev",
+  "description": "📚 Biblioteca de livros essenciais da área da programação.",
+  "language": "HTML",
+  "stargazers_count": 15615,
+  "updated_at": "2026-12-27T12:44:52Z"
+ },
+ {
+  "name": "Cade-meu-pacote",
+  "full_name": "g-arezi/Cade-meu-pacote",
+  "html_url": "https://github.com/g-arezi/Cade-meu-pacote",
+  "description": "Rastreamento unificado de encomendas com 20+ provedores nacionais e internacionais. Preparado para deploy na Vercel.",
+  "language": "TypeScript",
+  "stargazers_count": 1,
+  "updated_at": "2026-02-12T19:24:39Z"
+ },
+ {
+  "name": "Engenha-riov2",
+  "full_name": "g-arezi/Engenha-riov2",
+  "html_url": "https://github.com/g-arezi/Engenha-riov2",
+  "description": "Sistema de Gestão de Projetos",
+  "language": "PHP",
+  "stargazers_count": 1,
+  "updated_at": "2026-02-12T19:24:13Z"
+ },
+ {
+  "name": "Engenha-rio",
+  "full_name": "g-arezi/Engenha-rio",
+  "html_url": "https://github.com/g-arezi/Engenha-rio",
+  "description": "Sistema web completo para gestão de projetos de engenharia, desenvolvido em PHP puro com arquitetura MVC personalizada.",
+  "language": "PHP",
+  "stargazers_count": 1,
+  "updated_at": "2026-09-10T17:25:53Z"
+ },
+ {
+  "name": "Servidores",
+  "full_name": "g-arezi/Servidores",
+  "html_url": "https://github.com/g-arezi/Servidores",
+  "description": "Rust-v2121",
+  "language": "C#",
+  "stargazers_count": 1,
+  "updated_at": "2025-06-03T19:57:58Z"
+ },
+ {
+  "name": "Portifolio",
+  "full_name": "g-arezi/Portifolio",
+  "html_url": "https://github.com/g-arezi/Portifolio",
+  "description": "Meu portifólio",
+  "language": "JavaScript",
+  "stargazers_count": 1,
+  "updated_at": "2026-12-27T17:22:34Z"
+ }
+];

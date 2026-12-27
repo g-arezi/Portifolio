@@ -374,6 +374,10 @@ if (nextBtn && swiper) nextBtn.addEventListener('click', () => swiper.slideNext(
         starredLoaded = true;
 
         fetchCached(`https://api.github.com/users/${GITHUB_USER}/starred?per_page=100`)
+            .catch(err => {
+                if (window.STARRED_FALLBACK) return window.STARRED_FALLBACK.slice();
+                throw err;
+            })
             .then(repos => {
                 if (!repos.length) {
                     starredContainer.innerHTML = '<p class="empty-msg" data-i18n="projects.emptyStarred">Nenhum favorito encontrado.</p>';
