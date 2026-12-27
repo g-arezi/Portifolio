@@ -2373,3 +2373,8 @@ section {
 .project-private { color: var(--text-muted); }
 
 .project-page .btn { margin: 0 1rem 1rem 0; }
+
+/* Project pages have no scroll script, so the header is always opaque */
+body:has(.project-page) .header {
+    background: var(--bg-color);
+}
