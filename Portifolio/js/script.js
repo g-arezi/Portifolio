@@ -346,6 +346,10 @@ if (nextBtn && swiper) nextBtn.addEventListener('click', () => swiper.slideNext(
         if (!reposContainer) return;
 
         fetchCached(`https://api.github.com/users/${GITHUB_USER}/repos?sort=updated&per_page=100`)
+            .catch(err => {
+                if (window.REPOS_FALLBACK) return window.REPOS_FALLBACK.slice();
+                throw err;
+            })
             .then(repos => {
                 if (!repos.length) {
                     reposContainer.innerHTML = '<p class="empty-msg" data-i18n="projects.empty">Nenhum repositório encontrado.</p>';
