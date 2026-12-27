@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HelpDesk | Gabriel Arezi</title>
+    <meta name="description" content="Sistema de suporte técnico em PHP puro, com interface responsiva e tema claro/escuro.">
+    <link rel="icon" href="../img/Ícone V1.png" type="image/png">
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="dark-mode">
+    <header class="header">
+        <a href="../index.html" class="logo">Portfólio.</a>
+        <div class="header-actions">
+            <i class="bx bx-moon" id="darkMode-icon" role="button" tabindex="0" aria-label="Alternar tema"></i>
+        </div>
+    </header>
+
+    <main class="project-page">
+        <a class="repo-link back-link" href="../index.html#projects"><i class="bx bx-left-arrow-alt"></i> Voltar aos projetos</a>
+        <h1 class="heading">HelpDesk</h1>
+        <p class="project-page-about">Sistema de suporte técnico em PHP puro, com interface responsiva e tema claro/escuro.</p>
+        <ul class="project-tags">
+                <li>PHP</li>
+                <li>JavaScript</li>
+                <li>CSS</li>
+                <li>PHPMailer</li>
+                <li>Composer</li>
+        </ul>
+
+        <section class="project-block">
+            <h2>O que faz</h2>
+            <ul>
+                <li>Perfis de administrador, técnico e cliente, com aprovação de cadastros</li>
+                <li>Abertura, filtro e acompanhamento de chamados</li>
+                <li>Chat por chamado com envio de imagens</li>
+                <li>Mural público de chamados resolvidos</li>
+                <li>Notificações por e-mail</li>
+            </ul>
+        </section>
+
+        <section class="project-block">
+            <h2>Metodologia e arquitetura</h2>
+            <ul>
+                <li>Arquitetura MVC sem framework</li>
+                <li>Persistência em JSON com travamento atômico de arquivo (flock)</li>
+                <li>Layout responsivo com CSS custom properties</li>
+            </ul>
+        </section>
+
+        <a class="btn" href="https://github.com/g-arezi/HelpDeskv4" target="_blank" rel="noopener noreferrer"><i class="bx bxl-github"></i> Ver código no GitHub</a>
+    </main>
+
+    <script src="../js/theme-mode.js"></script>
+</body>
+</html>

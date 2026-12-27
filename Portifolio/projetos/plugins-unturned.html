@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pack de Plugins para Unturned | Gabriel Arezi</title>
+    <meta name="description" content="Pack de plugins para servidores de Unturned: polícia, assaltos, HUD com banco, concessionária, garagem, empregos e outros.">
+    <link rel="icon" href="../img/Ícone V1.png" type="image/png">
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="dark-mode">
+    <header class="header">
+        <a href="../index.html" class="logo">Portfólio.</a>
+        <div class="header-actions">
+            <i class="bx bx-moon" id="darkMode-icon" role="button" tabindex="0" aria-label="Alternar tema"></i>
+        </div>
+    </header>
+
+    <main class="project-page">
+        <a class="repo-link back-link" href="../index.html#projects"><i class="bx bx-left-arrow-alt"></i> Voltar aos projetos</a>
+        <h1 class="heading">Pack de Plugins para Unturned</h1>
+        <p class="project-page-about">Pack de plugins para servidores de Unturned: polícia, assaltos, HUD com banco, concessionária, garagem, empregos e outros.</p>
+        <ul class="project-tags">
+                <li>C#</li>
+                <li>OpenMod</li>
+                <li>RocketMod</li>
+                <li>MySQL</li>
+        </ul>
+
+        <section class="project-block">
+            <h2>Plugins do pack</h2>
+            <ul>
+                <li><strong>Sistema Policial:</strong> serviço, tablet, prisões com multa, guincho e registro de placas e imóveis</li>
+                <li><strong>Assaltos:</strong> joalheria e banco, com alerta à polícia e minigame no cofre</li>
+                <li><strong>HUD e Banco:</strong> HUD minimalista e banco com notas físicas</li>
+                <li><strong>Concessionária:</strong> compra de veículos com interface própria</li>
+                <li><strong>Garagem:</strong> guarda o veículo com pintura, pneus, barricadas e porta-malas</li>
+                <li><strong>Eletricista:</strong> emprego com serviços, minigame e pagamento no banco</li>
+                <li><strong>Colheita:</strong> colheita automática com trator</li>
+                <li><strong>Limite de Skills:</strong> nível máximo por grupo</li>
+                <li><strong>Force Spawn:</strong> renascimento em local definido</li>
+                <li><strong>Ocultar Nomes:</strong> esconde a etiqueta dos jogadores para roleplay</li>
+                <li><strong>Proteção de Veículos:</strong> bloqueia dano por armas corpo a corpo</li>
+                <li><strong>Sem Skins:</strong> remove skins e cosméticos no servidor</li>
+                <li><strong>Taser:</strong> mod de item que acompanha o pack</li>
+            </ul>
+        </section>
+
+        <section class="project-block">
+            <h2>Metodologia e arquitetura</h2>
+            <ul>
+                <li>Um módulo independente por funcionalidade, cada um com sua configuração</li>
+                <li>Integração entre plugins (o banco do HUD atende concessionária e empregos)</li>
+                <li>Interfaces próprias feitas em Unity</li>
+                <li>Código compartilhado entre OpenMod e RocketMod no sistema policial</li>
+            </ul>
+        </section>
+
+        <p class="project-private"><i class="bx bx-lock-alt"></i> Projeto privado: o código não está disponível publicamente.</p>
+    </main>
+
+    <script src="../js/theme-mode.js"></script>
+</body>
+</html>
