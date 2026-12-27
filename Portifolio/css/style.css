@@ -2313,11 +2313,3 @@ section {
     gap: 1rem;
     margin-top: auto;
 }
-
-@media (min-width: 900px) {
-    .projects-container.featured-projects {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        max-width: 90rem;
-        margin-inline: auto;
-    }
-}
