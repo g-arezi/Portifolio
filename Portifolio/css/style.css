@@ -2313,3 +2313,35 @@ section {
     gap: 1rem;
     margin-top: auto;
 }
+
+/* Hero description: solid panel so the 3D background doesn't compete with the text */
+.home-intro {
+    max-width: 60rem;
+    padding: 1.6rem 2rem;
+    border: .1rem solid var(--border-color);
+    border-radius: var(--radius-md);
+    background: rgba(255, 255, 255, .88);
+    backdrop-filter: blur(1.2rem);
+    -webkit-backdrop-filter: blur(1.2rem);
+}
+
+.dark-mode .home-intro {
+    background: rgba(8, 10, 24, .82);
+}
+
+.home-content .home-intro p {
+    color: var(--text-color);
+    margin-block: .4rem;
+}
+
+@media (max-width: 1049px) {
+    .home-intro {
+        margin-inline: auto;
+    }
+}
+
+/* Halo in the page color keeps the lines above the panel readable over the 3D mesh */
+.home-content .home-eyebrow,
+.home-content .home-role {
+    text-shadow: 0 0 .4rem var(--bg-color), 0 0 1rem var(--bg-color), 0 0 2rem var(--bg-color);
+}
